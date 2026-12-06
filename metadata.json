@@ -1,0 +1,6 @@
+{
+  "name": "1000HILLS",
+  "description": "Contemporary Rwandan luxury e-commerce platform for architectural apparel, leather goods, stoneware, and horology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
